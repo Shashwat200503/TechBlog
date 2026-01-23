@@ -1,0 +1,12 @@
+# NetBeans build folders
+/build/
+/dist/
+
+# NetBeans private settings
+/nbproject/private/
+
+# Logs
+*.log
+
+# Environment / secrets
+*.env
